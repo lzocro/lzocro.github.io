@@ -8,6 +8,35 @@
     - name: Languages
       value: English, French
 
+- title: Positions
+  type: time_table
+  contents:
+    - title: Assistant Professor
+      institution: Télécom Paris
+      year: 2027-
+      description:
+        - Hi!Paris Chair in Quantum Machine Learning.
+    - title: Ramon Llull Postdoctoral Fellow (MSCA COFUND)
+      institution: Universitat Pompeu Fabra, Barcelona
+      year: 2026
+      description:
+        - Worked with <a href="https://cs.bme.hu/~gergo/">Gergely Neu</a> and <a href="https://www.upf.edu/web/anders-jonsson">Anders Jonsson</a> in the <a href="https://www.upf.edu/web/ai-ml">AI &amp; ML group</a>.
+        - Research on Reinforcement Learning, Bandits, and generative models.
+        - Teaching an M1 course on Machine Learning and an L2 course on Optimisation.
+    - title: Research and teaching assistant (A.T.E.R.)
+      institution: CREST, ENSAE Paris and Inria (FairPlay team)
+      year: 2023-25
+      description:
+        - Worked with <a href="https://vianney.ai"> Vianney Perchet</a> 
+        - Teaching mostly M2 level courses in machine learning, with a bit of probability and optimisation on the side.
+        - Research in the FairPlay Inria team and at CREST, on Reinforcement Learning, Bandits, Algorithms with predictions and Hawkes processes.
+    - title: Researcher
+      institution: Criteo AI Lab
+      year: 2019-2020
+      description:
+        - Focused on real-time pricing and bidding in online second price auctions.
+
+
 - title: Education
   type: time_table
   contents:
@@ -30,25 +59,6 @@
       description:
         - Thesis on stochastic bandits.
 
-- title: Positions
-  type: time_table
-  contents:
-    - title : Ramon-Llull Postdoctoral Fellow
-      institution: Universitat Pompeu Fabra, Barcelona
-      year: 2026-
-      description:
-        - Research on Reinforcement Learning, Bandits, and optimisation.
-    - title: Research and teaching assistant (A.T.E.R.)
-      institution: CREST, ENSAE Paris and Inria (FairPlay team)
-      year: 2023-25
-      description:
-        - Teaching mostly M2 level courses in machine learning, with a bit of probability and optimisation on the side.
-        - Research in the FairPlay Inria team and at CREST, on Reinforcement Learning, Bandits, Algorithms with predictions and Hawkes processes.
-    - title: Researcher
-      institution: Criteo AI Lab
-      year: 2019-2020
-      description:
-        - Focused on real-time pricing and bidding in online second price auctions.
 
 - title: Other Interests
   type: list
